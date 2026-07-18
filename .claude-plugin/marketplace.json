@@ -1,0 +1,22 @@
+{
+  "name": "claude-skill-app-store-reviews-scraper",
+  "owner": {
+    "name": "John Cole",
+    "email": "29712567+johnisanerd@users.noreply.github.com"
+  },
+  "metadata": {
+    "description": "Scrape Apple App Store reviews into structured JSON with the Apify Apple App Store Reviews API.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "apify-app-store-reviews-scraper",
+      "source": "./apify-app-store-reviews-scraper",
+      "skills": "./",
+      "description": "Scrape Apple App Store reviews into structured JSON. Target by product ID or app name; one row per review with rating, title, text, author, reviewed version, and ISO dates, across 52 country stores and four sort orders.",
+      "keywords": ["apify", "app-store", "apple", "reviews", "reviews-scraper", "scraper", "json", "aso", "mcp", "claude"],
+      "category": "data-extraction",
+      "version": "1.0.0"
+    }
+  ]
+}
